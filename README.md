@@ -27,32 +27,45 @@ In windows 7 give the command arp -a
 
 ![alt text](image.png)
 
-
-From kali linux issue the command :
 sudo arpspoof -i eth0 -t <target system> <gateway>
 ## OUTPUT:
-
-![alt text](image-1.png)
-
  dsniff:
+
+ ![alt text](image-1.png)
+
+
+ Open Metasploit using: msfconsole
+
+msfconsole:
+
+![alt text](image-2.png)
 
 In Metasploit open the ftp console as below. Also you can try other ftp websites ftp.vim.org
 ## OUTPUT:
+arpspoof
+
+![alt text](image-3.png)
+
+
+In Kali issue the following commands:sudo dsnifff
+## OUTPUT:
+search ftp:
 
 ![alt text](image-4.png)
 
-In Kali issue the following commands:
-sudo dsnifff
-## OUTPUT:
+Invoke the wireshark and examine the various menus  and controls of the tool:
+
+## OUTPUT
 
 ![alt text](image-5.png)
 
 
-
-Invoke the wireshark and examine the various menus  and controls of the tool:
-
 ![alt text](image-6.png)
 
+
+## Ettercap
+
+![alt text](image-7.png)
 
 ## RESULT:
 The kali linux tools for ARP Attack and Network Sniffing were identified successfully
